@@ -5,7 +5,7 @@ One IAM role per project, all sharing a **single identical policy document**. Ac
 
 ![Attribute-based multi-account workforce access with IAM Account Access Manager](IAM-Arch.png)
 
-IAM Identity Center authenticates the user and resolves group membership. Account Access Manager maps that group to a role in a target account and assumes it with `sts:SetContext`. The role's `project` and `environment` tags surface as `aws:PrincipalTag/*`, and the policy compares them against the resource's tags at request time. Both must match, or the request is denied.
+IAM Identity Center authenticates the user and resolves group membership. Account Access Manager maps that group to a role in a target account and assumes it with `sts:SetContext`. The role's `project` and `environment` tags surface as `aws:PrincipalTag/*`, and the policy compares them against the resource's tags at request time. Both must match, or the request is denied. 
 
 ---
 
